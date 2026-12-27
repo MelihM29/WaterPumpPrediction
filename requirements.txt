@@ -1,0 +1,10 @@
+# Python 3.11, Windows or Linux x86-64, CPU only
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+joblib==1.4.2
+threadpoolctl==3.5.0
+catboost==1.2.8
+lightgbm==4.6.0
+xgboost-cpu==3.0.4

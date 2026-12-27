@@ -1,0 +1,18 @@
+# Private competition data, outputs and local environments
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.npz
+data/
+runs/
+results/
+catboost_info/
+*.log
+slurm-*.out
+.env
+.venv/
+.test-deps/
+__pycache__/
+*.py[cod]
+.pytest_cache/
